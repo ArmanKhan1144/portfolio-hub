@@ -4,17 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Arman Khan | DevOps, Linux Systems &amp; Infrastructure Engineer</title>
-  <meta name="description" content="Arman Khan — DevOps, Linux Systems &amp; Network Infrastructure Engineer specializing in Proxmox VE clusters, Docker, MikroTik VLAN segmentation, Nginx hardening, and CI/CD automation. Open to global visa sponsorship (EU Blue Card, UK, NZ, AU)." />
+  <meta name="description" content="Arman Khan — DevOps, Linux Systems &amp; Network Infrastructure Engineer specializing in Proxmox VE clusters, Terraform &amp; Ansible IaC, Docker, MikroTik VLAN segmentation, Nginx hardening, and CI/CD automation. Open to global visa sponsorship (EU Blue Card, UK, NZ, AU)." />
   <link rel="canonical" href="https://armankhan1144.github.io/portfolio-hub/" />
 
   <!-- Open Graph / LinkedIn / Slack preview -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Arman Khan | DevOps &amp; Infrastructure Engineer" />
-  <meta property="og:description" content="Production virtualization (Proxmox VE), MikroTik DMZ VLAN segmentation, hardened Linux/Nginx, and automated CI/CD. Open to global relocation &amp; visa sponsorship." />
+  <meta property="og:description" content="Production virtualization (Proxmox VE), Terraform &amp; Ansible IaC, MikroTik DMZ VLAN segmentation, hardened Linux/Nginx, and automated CI/CD. Open to global relocation &amp; visa sponsorship." />
   <meta property="og:url" content="https://armankhan1144.github.io/portfolio-hub/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Arman Khan | DevOps &amp; Infrastructure Engineer" />
-  <meta name="twitter:description" content="Proxmox VE clusters, MikroTik security, Nginx reverse proxies, and GitHub Actions CI/CD." />
+  <meta name="twitter:description" content="Proxmox VE clusters, Terraform &amp; Ansible IaC, MikroTik security, Nginx reverse proxies, and GitHub Actions CI/CD." />
   <meta name="theme-color" content="#070b14" />
 
   <!-- Fonts with clean system fallbacks -->
@@ -36,6 +36,9 @@
     ],
     "knowsAbout": [
       "Proxmox VE",
+      "Terraform",
+      "Ansible",
+      "Infrastructure as Code (IaC)",
       "Linux System Administration",
       "Docker",
       "MikroTik Routing & Firewall",
@@ -626,7 +629,7 @@
           <div><span class="t-prompt">$</span> <span class="t-cmd">gh workflow view deploy.yml</span></div>
           <div><span class="t-ok">&#10003;</span> Milestone 1: <span class="t-cmd">CI/CD &rarr; GitHub Pages</span> <span class="t-dim">[live]</span></div>
           <div><span class="t-ok">&#10003;</span> Milestone 2: <span class="t-cmd">DMZ VLAN 90 &amp; Tunnel</span> <span class="t-dim">[live]</span></div>
-          <div><span class="t-dim">&#9675;</span> Milestone 3: <span class="t-cmd">Terraform + Ansible IaC</span> <span class="t-dim">[planned]</span></div>
+          <div><span class="t-ok">&#10003;</span> Milestone 3: <span class="t-cmd">Terraform + Ansible IaC</span> <span class="t-dim">[live]</span></div>
           <div class="t-divider"></div>
           <div><span class="t-key">visa_targets:</span> [EU Blue Card, RWR, UK, NZ, AU]</div>
         </div>
@@ -640,8 +643,8 @@
         <div class="metric-label">Proxmox VE VMs &amp; LXC containers managed</div>
       </div>
       <div class="metric">
-        <div class="metric-val">CI/CD</div>
-        <div class="metric-label">Automated GitHub Actions deployments</div>
+        <div class="metric-val">IaC &amp; CI/CD</div>
+        <div class="metric-label">Terraform, Ansible &amp; GitHub Actions</div>
       </div>
       <div class="metric">
         <div class="metric-val">Zero-Trust</div>
@@ -711,14 +714,14 @@
               <polyline points="8 6 2 12 8 18"/>
             </svg>
           </div>
-          <h3>CI/CD &amp; Delivery Automation</h3>
+          <h3>IaC &amp; CI/CD Automation</h3>
           <p>
-            Git-driven deployment workflows with GitHub Actions, automated artifact publishing over HTTPS, and documented runbooks engineered for auditability.
+            Declarative Proxmox provisioning with Terraform, idempotent Ansible hardening, and Git-driven GitHub Actions pipelines engineered for auditability.
           </p>
           <div class="tags">
+            <span class="tag">Terraform</span>
+            <span class="tag">Ansible</span>
             <span class="tag">GitHub Actions</span>
-            <span class="tag">GitHub Pages</span>
-            <span class="tag">YAML</span>
             <span class="tag">DevSecOps</span>
           </div>
         </article>
@@ -779,18 +782,21 @@
         <article class="card">
           <div class="badge-row">
             <span class="mono" style="font-size:0.75rem;color:var(--muted);">MILESTONE 03</span>
-            <span class="badge b-plan">Planned</span>
+            <span class="badge b-live">Completed</span>
           </div>
           <h3>Proxmox IaC (Terraform + Ansible)</h3>
           <p>
-            Repeatable Infrastructure-as-Code templates to provision, harden, and patch Proxmox LXC/VM fleets automatically from version control with zero manual drift.
+            Provisioned isolated unprivileged Debian 12 LXCs (<span class="mono">210&ndash;211</span>) on VLAN 90 in 19s each via a least-privilege Proxmox API token, then converged key-only OpenSSH and hardened Nginx with zero drift and <span class="mono">changed=0</span> idempotency.
           </p>
           <div class="tags">
             <span class="tag">Terraform</span>
             <span class="tag">Ansible</span>
-            <span class="tag">IaC</span>
+            <span class="tag">bpg/proxmox</span>
+            <span class="tag">Debian 12</span>
           </div>
-          <span class="card-link" style="color:var(--muted);cursor:default;">Scheduled on 2026 roadmap</span>
+          <a class="card-link" href="https://github.com/ArmanKhan1144/portfolio-hub/blob/main/docs/milestone-3-proxmox-iac.md" target="_blank" rel="noopener">
+            Read Case Study &rarr;
+          </a>
         </article>
       </div>
     </section>
