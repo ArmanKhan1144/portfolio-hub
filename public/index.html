@@ -759,18 +759,21 @@
         <article class="card">
           <div class="badge-row">
             <span class="mono" style="font-size:0.75rem;color:var(--muted);">MILESTONE 02</span>
-            <span class="badge b-wip">In Progress</span>
+            <span class="badge b-live">Completed</span>
           </div>
-          <h3>Proxmox DMZ VLAN 50 &amp; Tunnel Lab</h3>
+          <h3>Zero-Trust DMZ (VLAN 90) &amp; Tunnel</h3>
           <p>
-            Isolating public-facing services in a tagged VLAN 50 behind MikroTik inter-VLAN firewall rules, hardened Nginx reverse proxy, and outbound-only Cloudflare Tunnel.
+            Isolated an unprivileged Debian 12 LXC on tagged VLAN 90 behind MikroTik CCR1036 stateful firewall rules blocking RFC1918 egress and router management, serving loopback-only hardened Nginx over an outbound HTTP/2 Cloudflare Tunnel.
           </p>
           <div class="tags">
-            <span class="tag">MikroTik</span>
-            <span class="tag">VLAN 50</span>
+            <span class="tag">MikroTik CCR1036</span>
+            <span class="tag">VLAN 90</span>
+            <span class="tag">Nginx</span>
             <span class="tag">cloudflared</span>
           </div>
-          <span class="card-link" style="color:var(--muted);cursor:default;">Architecture docs coming next</span>
+          <a class="card-link" href="https://github.com/ArmanKhan1144/portfolio-hub/blob/main/docs/zero-trust-dmz-architecture.md" target="_blank" rel="noopener">
+            Read Case Study &rarr;
+          </a>
         </article>
 
         <article class="card">
