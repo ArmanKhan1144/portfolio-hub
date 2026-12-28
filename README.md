@@ -11,5 +11,5 @@
 
 ## Active 2026 Lab Roadmap
 - [x] **Milestone 1:** Automated GitHub Actions → GitHub Pages CI/CD pipeline (`armankhan1144.github.io/portfolio-hub`)
-- [ ] **Milestone 2:** Proxmox DMZ VLAN 50 micro-segmentation behind MikroTik firewall, hardened Nginx reverse proxy, and Cloudflare Tunnel
+- | [**Zero-Trust DMZ & Edge Architecture**](docs/zero-trust-dmz-architecture.md) | MikroTik CCR1036, Proxmox LXC, Nginx, Cloudflare Tunnel | Completed
 - [ ] **Milestone 3:** Infrastructure as Code (Terraform + Ansible) for repeatable Proxmox LXC/VM provisioning
